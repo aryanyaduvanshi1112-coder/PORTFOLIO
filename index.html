@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">Aryan's Portfolio</div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-controls">
+            <button id="themeToggle" aria-label="Toggle Dark Mode">🌙</button>
+            <button class="hamburger" id="hamburger" aria-label="Menu">☰</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="greeting">Hello, I'm</p>
+            <h1>Aryan</h1>
+            <h2 class="subtitle">Web Developer &amp; Designer</h2>
+            <p class="bio">I build clean, responsive, and user-friendly websites and applications.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary">View My Work</a>
+                <a href="#contact" class="btn secondary">Get In Touch</a>
+            </div>
+        </div>
+        <div class="rightSection">
+    <img src="zzz.png.jpeg" alt="Profile Photo">
+</div>
+    </section>
+
+    <!-- About & Skills Section -->
+    <section id="about" class="section">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-container">
+            <div class="about-text">
+                <p>My name is Aryan Yadav, and I am currently pursuing my B.Tech at Shri Ramswaroop Memorial University. I completed my Class 12 from Sant Atulanand Residential Academy, Varanasi. I am passionate about technology, learning new skills, and exploring the field of Computer Science. I am driven by curiosity, self-improvement, and the desire to build practical knowledge. I enjoy working on projects, solving problems, and learning things that help me grow both personally and professionally.</p> 
+            <div class="skills">
+                <h3>Core Skills</h3>
+                <div class="skill-tags">
+                    <span>Web Designeer</span>
+                    <span>Video Editor</span>
+                    <span>web Developer</span>
+                    <span>Responsive Design</span>
+                    <span>Git &amp; GitHub</span>
+                    <span>UI/UX Basics</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <h2 class="section-title">My Projects</h2>
+        
+        <!-- Filter Buttons -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="web">Web Apps</button>
+            <button class="filter-btn" data-filter="design">Design</button>
+        </div>
+
+        <!-- Project Cards -->
+        <div class="projects-grid">
+            <div class="project-card" data-category="web">
+                <div class="project-info">
+                    <h3>Project One</h3>
+                    <p>A brief description of what this project does and the technologies used to build it.</p>
+                    <div class="project-links">
+                        <a href="#" target="_blank">Live Demo</a>
+                        <a href="#" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card" data-category="design">
+                <div class="project-info">
+                    <h3>Project Two</h3>
+                    <p>A brief description of what this project does and the technologies used to build it.</p>
+                    <div class="project-links">
+                        <a href="#" target="_blank">Live Demo</a>
+                        <a href="#" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card" data-category="web">
+                <div class="project-info">
+                    <h3>Project Three</h3>
+                    <p>A brief description of what this project does and the technologies used to build it.</p>
+                    <div class="project-links">
+                        <a href="#" target="_blank">Live Demo</a>
+                        <a href="#" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <h2 class="section-title">Contact Me</h2>
+        <form id="contactForm" class="contact-form">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn primary">Send Message</button>
+            <p id="formStatus" class="form-status"></p>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Your Name. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
